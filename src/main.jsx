@@ -29,37 +29,50 @@ function MuteButton({ videoRef }) {
   }
   return <button type="button" data-sound-button className="sound-pill" onClick={toggle} aria-label={muted ? 'Turn sound on' : 'Mute video'}>{muted ? '🔇 Sound off' : '🔊 Sound on'}</button>
 }
-function useVisiblePlayback(videoRef) {
+function useVisiblePlayback(videoRef, src) {
   useEffect(() => {
     const video = videoRef.current
     if (!video) return
+    let visible = false
+    let loaded = false
+    const loadAndPlay = () => {
+      if (!loaded) { video.src = src; video.load(); loaded = true }
+      if (visible) video.play().catch(() => {})
+    }
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) video.play().catch(() => {})
+        visible = entry.isIntersecting
+        if (visible) loadAndPlay()
         else video.pause()
       })
-    }, { threshold: 0.2, rootMargin: '80px 0px' })
+    }, { threshold: 0.05, rootMargin: '320px 0px' })
     observer.observe(video)
     return () => observer.disconnect()
-  }, [videoRef])
+  }, [videoRef, src])
 }
 function SoundVideo({ src, poster, title, className = '' }) {
   const ref = useRef(null)
-  useVisiblePlayback(ref)
-  return <div className={'video-shell ' + className}><video ref={ref} src={src} poster={poster} muted loop playsInline preload="metadata" aria-label={title} /><MuteButton videoRef={ref} /></div>
+  useVisiblePlayback(ref, src)
+  return <div className={'video-shell ' + className}><video ref={ref} poster={poster} muted loop playsInline preload="none" aria-label={title} /><MuteButton videoRef={ref} /></div>
 }
 function StarMark({ className = '' }) {
   return <svg className={'star-mark ' + className} viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.25 2.98 6.06 6.69.97-4.84 4.72 1.14 6.66L12 17.52l-5.97 3.14 1.14-6.66-4.84-4.72 6.69-.97L12 2.25Z" /></svg>
 }
 function RawVideo({ item }) {
   const ref = useRef(null)
-  useVisiblePlayback(ref)
-  return <article className="raw-video-card"><video ref={ref} src={item.src} muted loop playsInline controls preload="metadata" aria-label={item.title} /><div className="raw-video-caption"><span>{item.title}</span><MuteButton videoRef={ref} /></div>{item.roles?.length > 0 && <div className="role-list raw-video-roles"><span>MY ROLE</span>{item.roles.map(role => <b key={role}>{role}</b>)}</div>}</article>
+  useVisiblePlayback(ref, item.src)
+  const fullscreen = () => {
+    const video = ref.current
+    if (!video) return
+    if (video.requestFullscreen) video.requestFullscreen().catch(() => {})
+    else video.webkitEnterFullscreen?.()
+  }
+  return <article className="raw-video-card"><div className="raw-video-frame"><video ref={ref} muted loop playsInline controls preload="none" aria-label={item.title} /><button type="button" className="fullscreen-button" onClick={fullscreen}>Full screen</button></div><div className="raw-video-caption"><span>{item.title}</span><MuteButton videoRef={ref} /></div>{item.roles?.length > 0 && <div className="role-list raw-video-roles"><span>MY ROLE</span>{item.roles.map(role => <b key={role}>{role}</b>)}</div>}</article>
 }
 function BTSVideo({ src, label }) {
   const ref = useRef(null)
-  useVisiblePlayback(ref)
-  return <video ref={ref} src={src} muted loop playsInline controls preload="metadata" aria-label={label} />
+  useVisiblePlayback(ref, src)
+  return <video ref={ref} muted loop playsInline controls preload="none" aria-label={label} />
 }
 function Rail({ title, id, className = '', items, render }) {
   const rail = useRef(null)
@@ -76,7 +89,7 @@ function App() {
   const [content, setContent] = useState(null)
   const [error, setError] = useState(false)
   const [filter, setFilter] = useState('All')
-  useReveal(Boolean(content))
+  useReveal(Boolean(content) && filter)
   useEffect(() => { fetch(CONTENT_URL).then(r => { if (!r.ok) throw new Error('content'); return r.json() }).then(setContent).catch(() => setError(true)) }, [])
   if (error) return <main className="load-error"><h1>Portfolio content could not load.</h1><p>Please check the CMS content file and refresh.</p></main>
   if (!content) return <div className="loading">KAWSAR.ANIK <span>LOADING</span></div>
