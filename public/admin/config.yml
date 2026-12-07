@@ -3,7 +3,7 @@ backend:
   branch: main
 media_folder: public/media
 public_folder: /media
-site_url: https://YOUR_NETLIFY_SITE.netlify.app
+site_url: https://kawsar-anik-portfolio.netlify.app
 publish_mode: simple
 collections:
   - name: portfolio
