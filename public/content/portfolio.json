@@ -57,87 +57,200 @@
       "src": "/media/showreel.mp4"
     },
     {
-      "title": "OVC Showreel 02",
+      "title": "OVC Showreel 1",
+      "src": "/media/efood-dokan.mp4"
+    },
+    {
+      "title": "OVC Showreel 2",
       "src": "/media/ovc-02.mp4"
     },
     {
-      "title": "OVC Showreel 03",
+      "title": "OVC Showreel 3",
       "src": "/media/ovc-03.mp4"
     }
   ],
   "projects": [
     {
-      "title": "ITS Academy",
-      "category": "Education",
-      "src": "/media/its-academy.mp4",
-      "poster": "/media/Thumbnail.jpg",
-      "description": "Campaign videos and student-first education content.",
-      "roles": []
-    },
-    {
-      "title": "Bite On",
+      "description": "Video from the Bite On Drive collection.",
       "category": "Brand film",
-      "src": "/media/bite-on.mp4",
-      "description": "Food brand storytelling built around energetic visual pacing.",
+      "src": "/media/drive-videos/bite-on/clip-01.mp4",
+      "title": "Bite On · AQMegKhPB61H_OBgBeBq5SpQX9bPoo1tvdopc6q31ZtzaGbl2OVzGNV04lvOO-FkuqkIdyRbHFrPN7s7xste2RZx-ehZxmixMrsZ60bG8VVU7Q",
       "roles": []
     },
     {
-      "title": "Efood Dokan",
-      "category": "Commercial",
-      "src": "/media/efood-dokan.mp4",
-      "description": "Short promotional content for food and product campaigns.",
+      "description": "Video from the Bite On Drive collection.",
+      "category": "Brand film",
+      "src": "/media/media/bite-on.mp4",
+      "title": "Bite On · AQMLu-nGLq3v1tbs85CD3wL144MTL82sh4zSMV6CwKBDNAQ49K-Z2ibsSk0GxVZYxbnHlMfjVqYyX6Ow9QRqXAEo4YUSrPQjpxhysbmtJ37Vww",
       "roles": []
     },
     {
-      "title": "Igloo Ice Cream",
-      "category": "Product film",
-      "src": "/media/igloo-ice-cream.mp4",
-      "description": "Bright, playful product storytelling.",
+      "description": "Video from the Bite On Drive collection.",
+      "category": "Brand film",
+      "src": "/media/drive-videos/bite-on/clip-03.mp4",
+      "title": "Bite On · AQNrlLHCG9YgIdxPQG4QpKNx10r27Q1NZBMvQLVuzAXwhrHG0o1rtj6fk3VT0kUcMAs6s2__pVqPGNC7rkILg4WwQyQedihGKg7XmiXzZsSipA",
       "roles": []
     },
     {
-      "title": "Matcha Coffee",
+      "description": "Video from the Bite On Drive collection.",
+      "category": "Brand film",
+      "src": "/media/drive-videos/bite-on/clip-04.mp4",
+      "title": "Bite On · AQO_f1QuMJi3_ruclBNLqvVZWOT_Riz3RcSjid_HsZvtYmHmgaYtgJj3Am-hnW_h-lqAN6n23FYsxJNwgECQtUOYNItKWBCTQTzgKKavUFaTBw",
+      "roles": []
+    },
+    {
+      "description": "Video from the Creative Ventures Drive collection.",
       "category": "Social content",
-      "src": "/media/matcha-coffee.mp4",
-      "description": "Lifestyle-led café content with a relaxed visual rhythm.",
-      "roles": []
-    },
-    {
-      "title": "The Noor",
-      "category": "Product content",
-      "src": "/media/the-noor.mp4",
-      "description": "A clean product story for skincare.",
-      "roles": []
-    },
-    {
-      "title": "Power Gear",
-      "category": "Brand content",
-      "src": "/media/power-gear.mp4",
-      "description": "A confident, product-first brand edit.",
-      "roles": []
-    },
-    {
-      "title": "Mais Industries LTD",
-      "category": "Brand story",
-      "src": "/media/mais-industries.mp4",
-      "description": "Corporate and industrial brand storytelling.",
-      "roles": []
-    },
-    {
+      "src": "/media/media/creative-ventures.mp4",
       "title": "Creative Ventures",
-      "category": "Social content",
-      "src": "/media/creative-ventures.mp4",
-      "description": "Creative social content shaped around a strong visual hook.",
       "roles": []
     },
     {
-      "title": "Dance Cover",
+      "description": "Video from the dance cover Drive collection.",
       "category": "Performance",
-      "src": "/media/dance-cover.mp4",
-      "description": "Performance cinematography and movement-led storytelling.",
-      "roles": [
-        "Cinematography"
-      ]
+      "src": "/media/media/dance-cover.mp4",
+      "title": "dance cover",
+      "roles": []
+    },
+    {
+      "description": "Video from the Efood Dokan Drive collection.",
+      "category": "Commercial",
+      "src": "/media/media/showreel.mp4",
+      "title": "Efood Dokan · AQPmBdjnDmJgfDyIEYTsYXC3lgc7gFi8eRm4Xy7Zcn0P87GydRdf8ekhqFVOxB-ZV0HVYtdvEElZyfJkK_3DIRp2i6NIze7W2nzbR2O2cY8bkQ",
+      "roles": []
+    },
+    {
+      "description": "Video from the Efood Dokan Drive collection.",
+      "category": "Commercial",
+      "src": "/media/media/ovc-03.mp4",
+      "title": "Efood Dokan · AQPU1YrF-1cGisQtoDzGedUTpEdYn_-e9AC2X6BOLe0MR7TSFvBKZ68Uql9pRhcOdoslwyObYtNL9wFG0tp8-bTlPZwU0F1vBZvg5ysaN7whEQ",
+      "roles": []
+    },
+    {
+      "description": "Video from the Efood Dokan Drive collection.",
+      "category": "Commercial",
+      "src": "/media/drive-videos/efood-dokan/clip-03.mp4",
+      "title": "Efood Dokan · টক-মিষ্টি স্বাদের মজাদার তেঁতুল ললিপপ, একবার খেলেই মন চাইবে বারবার",
+      "roles": []
+    },
+    {
+      "description": "Video from the Efood Dokan Drive collection.",
+      "category": "Commercial",
+      "src": "/media/drive-videos/efood-dokan/clip-04.mp4",
+      "title": "Efood Dokan · স্টক সীমিত, তাই অর্ডার করুন এখনই।",
+      "roles": []
+    },
+    {
+      "description": "Video from the Igloo Ice Cream Drive collection.",
+      "category": "Product film",
+      "src": "/media/media/igloo-ice-cream.mp4",
+      "title": "Igloo Ice Cream · AQO5lsizCcLZFLTTLZHCaNqugP5t-COfOj5fsP6pOa35N2xgUq1LlsW7-PHQ8cgFxRUHcaaANXLDQIGve9dQhpcUJiqNUmmv_JMf6pIpmBeFwg",
+      "roles": []
+    },
+    {
+      "description": "Video from the Igloo Ice Cream Drive collection.",
+      "category": "Product film",
+      "src": "/media/media/ovc-02.mp4",
+      "title": "Igloo Ice Cream · AQPuBjKRid_5MJkdt-PyeODNToiY7OK3cjL-QyQQgHxK8DrKsUBUptShZfXlMUFsYAuIDQfEEMcWsR3m7UVnot31HxLK9Z9Rut6PK654S7Gk0g",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-01.mp4",
+      "title": "ITS Academy · Lets play a QnA 😉",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-02.mp4",
+      "title": "ITS Academy · 𝐑𝐚𝐩𝐢𝐝 𝐑𝐚𝐧𝐤𝐞𝐫 is all you need to test your preparation. See where you stand",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/media/its-academy.mp4",
+      "title": "ITS Academy · Rapid Ranker পরীক্ষা দিয়ে যাচাই করো নিজের প্রস্তুতি এবং ভালো র‍্যাঙ্কের সাথে জিতে নাও স্কলারশিপ।",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-04.mp4",
+      "title": "ITS Academy · অপহরণ হল ITS এর ComeBack Revison Batch এর Student..অত-পর (দেখুন ভিডিও সহ)",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-05.mp4",
+      "title": "ITS Academy · ইংরেজিতে তোমাদের ভয়কে দূর করতে আসছেন হৃদি আপু 🔥",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-06.mp4",
+      "title": "ITS Academy · তোমার English কে Confidence এ রূপ দিতে…Join Our “NextGen Spoken English Course”কোর্সটিতে কিনতে চ",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-07.mp4",
+      "title": "ITS Academy · তোমার জীবনে শেষ মানেই কিন্তু শেষ না, হয়তো শেষ থেকে শুরু...",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-08.mp4",
+      "title": "ITS Academy · নিজেকে যাচাই করার এবং পুরস্কার জেতার সুবর্ণ সুযোগ! 🔥📢 Toppers 1.0 Contest🧠 পরীক্ষার বিষয়-⚡ Ph",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-09.mp4",
+      "title": "ITS Academy · নিজের IELTS Speaking কে আরও জোরদার করতে… নিচে দেওয়া Link এ Click করো।",
+      "roles": []
+    },
+    {
+      "description": "Video from the ITS Academy Drive collection.",
+      "category": "Education",
+      "src": "/media/drive-videos/its-academy/clip-10.mp4",
+      "title": "ITS Academy · পরীক্ষার আগের রাত তুমি হলে কি করতে পড়তে নাকি রিভিশন দিতে 🤔",
+      "roles": []
+    },
+    {
+      "description": "Video from the Mais Industries LTD Drive collection.",
+      "category": "Brand story",
+      "src": "/media/media/mais-industries.mp4",
+      "title": "Mais Industries LTD",
+      "roles": []
+    },
+    {
+      "description": "Video from the Matcha Coffee Drive collection.",
+      "category": "Social content",
+      "src": "/media/media/matcha-coffee.mp4",
+      "title": "Matcha Coffee",
+      "roles": []
+    },
+    {
+      "description": "Video from the Power Gear Drive collection.",
+      "category": "Brand content",
+      "src": "/media/media/power-gear.mp4",
+      "title": "Power Gear",
+      "roles": []
+    },
+    {
+      "description": "Video from the The Noor Drive collection.",
+      "category": "Product content",
+      "src": "/media/media/the-noor.mp4",
+      "title": "The Noor",
+      "roles": []
     }
   ],
   "designArtworks": [
