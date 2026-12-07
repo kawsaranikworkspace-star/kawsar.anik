@@ -53,11 +53,16 @@ collections:
             fields:
               - { label: Title, name: title, widget: string }
               - { label: Video, name: src, widget: file }
+              - label: My roles
+                name: roles
+                widget: list
+                field: { label: Role, name: role, widget: string }
           - label: Projects
             name: projects
             widget: list
             fields:
               - { label: Project title, name: title, widget: string }
+              - { label: Client / collection, name: collection, widget: string }
               - { label: Category, name: category, widget: string }
               - { label: Video, name: src, widget: file }
               - { label: Poster image, name: poster, widget: image, required: false }
@@ -78,3 +83,4 @@ collections:
             name: btsPhotos
             widget: list
             field: { label: BTS photo, name: photo, widget: image }
+
