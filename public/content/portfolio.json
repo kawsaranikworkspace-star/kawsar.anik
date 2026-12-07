@@ -41,15 +41,42 @@
     "Behind the scenes"
   ],
   "brands": [
-    { "brand": "Bite On", "logo": "" },
-    { "brand": "Creative Ventures", "logo": "" },
-    { "brand": "Efood Dokan", "logo": "" },
-    { "brand": "Igloo", "logo": "" },
-    { "brand": "ITS Academy", "logo": "" },
-    { "brand": "Mais Industries", "logo": "" },
-    { "brand": "Matcha Coffee", "logo": "" },
-    { "brand": "Power Gear", "logo": "" },
-    { "brand": "The Noor", "logo": "" }
+    {
+      "brand": "Bite On",
+      "logo": "/media/img_8556.jpeg"
+    },
+    {
+      "brand": "Creative Ventures",
+      "logo": ""
+    },
+    {
+      "brand": "Efood Dokan",
+      "logo": ""
+    },
+    {
+      "brand": "Igloo",
+      "logo": "/media/img_8557.png"
+    },
+    {
+      "brand": "ITS Academy",
+      "logo": ""
+    },
+    {
+      "brand": "Mais Industries",
+      "logo": ""
+    },
+    {
+      "brand": "Matcha Coffee",
+      "logo": ""
+    },
+    {
+      "brand": "Power Gear",
+      "logo": ""
+    },
+    {
+      "brand": "The Noor",
+      "logo": ""
+    }
   ],
   "ovcVideos": [
     {
