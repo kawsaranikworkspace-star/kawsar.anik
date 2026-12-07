@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 
-const CONTENT_URL = import.meta.env.BASE_URL + 'content/portfolio.json'
+const CONTENT_URL = import.meta.env.BASE_URL + 'content/portfolio.json?v=07099e6'
 function useReveal(active) {
   useEffect(() => {
     if (!active) return
@@ -100,6 +100,7 @@ function App() {
   </>
 }
 createRoot(document.getElementById('root')).render(<App />)
+
 
 
 
