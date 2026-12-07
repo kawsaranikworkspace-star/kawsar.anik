@@ -1,6 +1,6 @@
 {
   "name": "Kawsar.anik",
-  "role": "Creative Director · Actor · Video Editor",
+  "role": "Creative Director · Editor  · Cinematographer",
   "intro": "I am a Creative Director, actor, and video editor. I shape ideas from the first concept and script to direction, performance, and the final cut.",
   "about": "Kawsar Anik is a Creative Director, actor, and video editor. He brings stories from concept to screen through creative direction, performance, scripting, and precise editing.",
   "heroImage": "/media/kawsar-smiling.jpg",
@@ -22,6 +22,14 @@
     "whatsappDisplay": "+880 1701-402173",
     "email": "kawsarr.anik@gmail.com"
   },
+  "roles": [
+    "Creative Director",
+    "Acting",
+    "Edit Concept",
+    "Script",
+    "Direction",
+    "Editing"
+  ],
   "videoTypes": [
     "Brand films",
     "Commercials",
@@ -176,13 +184,5 @@
     "/media/bts/IMG_1964.jpeg",
     "/media/bts/IMG_1966.jpeg",
     "/media/bts/IMG_1971.jpeg"
-  ],
-  "roles": [
-    "Creative Director",
-    "Acting",
-    "Edit Concept",
-    "Script",
-    "Direction",
-    "Editing"
   ]
 }
