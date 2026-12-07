@@ -1,9 +1,12 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: kawsaranikworkspace-star/kawsar.anik
   branch: main
+  base_url: https://kawsar-anik.pages.dev
+  auth_endpoint: /api/oauth/auth
 media_folder: public/media
 public_folder: /media
-site_url: https://kawsar-anik-portfolio.netlify.app
+site_url: https://kawsar-anik.pages.dev
 publish_mode: simple
 collections:
   - name: portfolio
