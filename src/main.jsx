@@ -79,8 +79,9 @@ function Rail({ title, id, className = '', items, render }) {
   return <div className={className}><div className="rail-tools"><span>{title}</span><div><button aria-label={'Scroll ' + title + ' left'} onClick={() => rail.current?.scrollBy({ left: -rail.current.clientWidth * .78, behavior: 'smooth' })}>←</button><button aria-label={'Scroll ' + title + ' right'} onClick={() => rail.current?.scrollBy({ left: rail.current.clientWidth * .78, behavior: 'smooth' })}>→</button></div></div><div id={id} ref={rail} className="horizontal-rail">{items.map(render)}</div></div>
 }
 function BrandMarquee({ brands }) {
-  const items = brands.concat(brands)
-  return <div className="brand-marquee" aria-label="Brands and collaborators"><div className="brand-track">{items.map((brand, index) => <span className={'wordmark mark-' + (index % 5)} key={brand + '-' + index}><StarMark />{brand}</span>)}</div></div>
+  const entries = brands.map(brand => typeof brand === 'string' ? { brand, logo: '' } : brand)
+  const items = entries.concat(entries)
+  return <div className="brand-marquee" aria-label="Brands and collaborators"><div className="brand-track">{items.map((entry, index) => <span className={'wordmark mark-' + (index % 5)} key={(entry.brand || 'client') + '-' + index}>{entry.logo ? <img src={entry.logo} alt={entry.brand + ' logo'} loading="lazy" /> : <><StarMark />{entry.brand}</>}</span>)}</div></div>
 }
 function TextTicker({ items }) {
   return <div className="type-ticker" aria-label="Video and creative specialties"><div className="type-track">{items.concat(items).map((item, index) => <span key={item + '-' + index}>{item}<b><StarMark /></b></span>)}</div></div>

@@ -41,15 +41,15 @@
     "Behind the scenes"
   ],
   "brands": [
-    "Bite On",
-    "Creative Ventures",
-    "Efood Dokan",
-    "Igloo",
-    "ITS Academy",
-    "Mais Industries",
-    "Matcha Coffee",
-    "Power Gear",
-    "The Noor"
+    { "brand": "Bite On", "logo": "" },
+    { "brand": "Creative Ventures", "logo": "" },
+    { "brand": "Efood Dokan", "logo": "" },
+    { "brand": "Igloo", "logo": "" },
+    { "brand": "ITS Academy", "logo": "" },
+    { "brand": "Mais Industries", "logo": "" },
+    { "brand": "Matcha Coffee", "logo": "" },
+    { "brand": "Power Gear", "logo": "" },
+    { "brand": "The Noor", "logo": "" }
   ],
   "ovcVideos": [
     {

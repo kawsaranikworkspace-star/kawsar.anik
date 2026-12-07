@@ -49,7 +49,9 @@ collections:
           - label: Client wordmarks
             name: brands
             widget: list
-            field: { label: Brand, name: brand, widget: string }
+            fields:
+              - { label: Client name, name: brand, widget: string }
+              - { label: Logo (optional), name: logo, widget: image, required: false }
           - label: OVC videos
             name: ovcVideos
             widget: list
