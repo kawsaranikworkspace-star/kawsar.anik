@@ -1,0 +1,80 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: public/media
+public_folder: /media
+site_url: https://YOUR_NETLIFY_SITE.netlify.app
+publish_mode: simple
+collections:
+  - name: portfolio
+    label: Portfolio
+    files:
+      - name: main
+        label: Main Portfolio
+        file: public/content/portfolio.json
+        format: json
+        fields:
+          - { label: Name, name: name, widget: string }
+          - { label: Professional title, name: role, widget: string }
+          - { label: Intro, name: intro, widget: text }
+          - { label: About, name: about, widget: text }
+          - { label: Hero photo, name: heroImage, widget: image }
+          - label: Other profile photos
+            name: portraits
+            widget: list
+            fields:
+              - { label: Photo, name: src, widget: image }
+              - { label: Caption, name: label, widget: string }
+          - label: Contact and social links
+            name: social
+            widget: object
+            fields:
+              - { label: Behance, name: behance, widget: string }
+              - { label: Instagram, name: instagram, widget: string }
+              - { label: Facebook, name: facebook, widget: string }
+              - { label: WhatsApp link, name: whatsapp, widget: string }
+              - { label: WhatsApp display number, name: whatsappDisplay, widget: string }
+              - { label: Email, name: email, widget: string }
+          - label: Roles and skills
+            name: roles
+            widget: list
+            field: { label: Skill, name: skill, widget: string }
+          - label: Video types
+            name: videoTypes
+            widget: list
+            field: { label: Video type, name: type, widget: string }
+          - label: Client wordmarks
+            name: brands
+            widget: list
+            field: { label: Brand, name: brand, widget: string }
+          - label: OVC videos
+            name: ovcVideos
+            widget: list
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Video, name: src, widget: file }
+          - label: Projects
+            name: projects
+            widget: list
+            fields:
+              - { label: Project title, name: title, widget: string }
+              - { label: Category, name: category, widget: string }
+              - { label: Video, name: src, widget: file }
+              - { label: Poster image, name: poster, widget: image, required: false }
+              - { label: Project details, name: description, widget: text }
+              - label: My roles on this project
+                name: roles
+                widget: list
+                field: { label: Role, name: role, widget: string }
+          - label: Behance design frames
+            name: designArtworks
+            widget: list
+            field: { label: Artwork, name: artwork, widget: image }
+          - label: Behind the scenes videos
+            name: btsVideos
+            widget: list
+            field: { label: BTS video, name: video, widget: file }
+          - label: Behind the scenes photos
+            name: btsPhotos
+            widget: list
+            field: { label: BTS photo, name: photo, widget: image }

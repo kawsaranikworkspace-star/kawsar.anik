@@ -1,0 +1,188 @@
+{
+  "name": "Kawsar Anik",
+  "role": "Creative Director · Actor · Video Editor",
+  "intro": "I am a Creative Director, actor, and video editor. I shape ideas from the first concept and script to direction, performance, and the final cut.",
+  "about": "Kawsar Anik is a Creative Director, actor, and video editor. He brings stories from concept to screen through creative direction, performance, scripting, and precise editing.",
+  "heroImage": "/media/kawsar-smiling.jpg",
+  "portraits": [
+    {
+      "src": "/media/portrait-dark.png",
+      "label": "Studio portrait"
+    },
+    {
+      "src": "/media/profile-sports.jpg",
+      "label": "Spain shirt portrait"
+    }
+  ],
+  "social": {
+    "behance": "https://www.behance.net/kawsarranik",
+    "instagram": "https://www.instagram.com/kawsarr.anik/",
+    "facebook": "https://www.facebook.com/kawsarr.anik",
+    "whatsapp": "https://wa.me/8801701402173",
+    "whatsappDisplay": "+880 1701-402173",
+    "email": "kawsarr.anik@gmail.com"
+  },
+  "videoTypes": [
+    "Brand films",
+    "Commercials",
+    "Acting",
+    "Product stories",
+    "Social reels",
+    "Education content",
+    "Performance films",
+    "Behind the scenes"
+  ],
+  "brands": [
+    "Bite On",
+    "Creative Ventures",
+    "Efood Dokan",
+    "Igloo",
+    "ITS Academy",
+    "Mais Industries",
+    "Matcha Coffee",
+    "Power Gear",
+    "The Noor"
+  ],
+  "ovcVideos": [
+    {
+      "title": "OVC Showreel 01",
+      "src": "/media/showreel.mp4"
+    },
+    {
+      "title": "OVC Showreel 02",
+      "src": "/media/ovc-02.mp4"
+    },
+    {
+      "title": "OVC Showreel 03",
+      "src": "/media/ovc-03.mp4"
+    }
+  ],
+  "projects": [
+    {
+      "title": "ITS Academy",
+      "category": "Education",
+      "src": "/media/its-academy.mp4",
+      "poster": "/media/Thumbnail.jpg",
+      "description": "Campaign videos and student-first education content.",
+      "roles": []
+    },
+    {
+      "title": "Bite On",
+      "category": "Brand film",
+      "src": "/media/bite-on.mp4",
+      "description": "Food brand storytelling built around energetic visual pacing.",
+      "roles": []
+    },
+    {
+      "title": "Efood Dokan",
+      "category": "Commercial",
+      "src": "/media/efood-dokan.mp4",
+      "description": "Short promotional content for food and product campaigns.",
+      "roles": []
+    },
+    {
+      "title": "Igloo Ice Cream",
+      "category": "Product film",
+      "src": "/media/igloo-ice-cream.mp4",
+      "description": "Bright, playful product storytelling.",
+      "roles": []
+    },
+    {
+      "title": "Matcha Coffee",
+      "category": "Social content",
+      "src": "/media/matcha-coffee.mp4",
+      "description": "Lifestyle-led café content with a relaxed visual rhythm.",
+      "roles": []
+    },
+    {
+      "title": "The Noor",
+      "category": "Product content",
+      "src": "/media/the-noor.mp4",
+      "description": "A clean product story for skincare.",
+      "roles": []
+    },
+    {
+      "title": "Power Gear",
+      "category": "Brand content",
+      "src": "/media/power-gear.mp4",
+      "description": "A confident, product-first brand edit.",
+      "roles": []
+    },
+    {
+      "title": "Mais Industries LTD",
+      "category": "Brand story",
+      "src": "/media/mais-industries.mp4",
+      "description": "Corporate and industrial brand storytelling.",
+      "roles": []
+    },
+    {
+      "title": "Creative Ventures",
+      "category": "Social content",
+      "src": "/media/creative-ventures.mp4",
+      "description": "Creative social content shaped around a strong visual hook.",
+      "roles": []
+    },
+    {
+      "title": "Dance Cover",
+      "category": "Performance",
+      "src": "/media/dance-cover.mp4",
+      "description": "Performance cinematography and movement-led storytelling.",
+      "roles": [
+        "Cinematography"
+      ]
+    }
+  ],
+  "designArtworks": [
+    "/media/Thumbnail.jpg",
+    "/media/Thumbnail%20(1).jpg",
+    "/media/Thumbnail%20(2).jpg",
+    "/media/Thumbnail%20(3).jpg",
+    "/media/Thumbnail%20(4).jpg",
+    "/media/Thumbnail%20(5).jpg",
+    "/media/Thumbnail%20(6).jpg",
+    "/media/Thumbnail%20(7).jpg",
+    "/media/Thumbnail%20(8).jpg",
+    "/media/Thumbnail%20(9).jpg",
+    "/media/Thumbnail%20(10).jpg",
+    "/media/Thumbnail%20(11).jpg",
+    "/media/Thumbnail%20(12).jpg",
+    "/media/Thumbnail%20(13).jpg",
+    "/media/Thumbnail%20(14).jpg",
+    "/media/Thumbnail%20(15).jpg",
+    "/media/Thumbnail%20(16).jpg",
+    "/media/Thumbnail%20(17).jpg",
+    "/media/Thumbnail%20(18).jpg",
+    "/media/Thumbnail%20(19).jpg"
+  ],
+  "btsVideos": [
+    "/media/bts/ig_highlight_story_001_video.mp4",
+    "/media/bts/ig_highlight_story_001_video%20(1).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(2).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(3).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(4).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(5).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(6).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(7).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(8).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(9).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(10).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(11).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(12).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(13).mp4",
+    "/media/bts/ig_highlight_story_001_video%20(14).mp4"
+  ],
+  "btsPhotos": [
+    "/media/bts/7BF45ADC-8D27-4DDC-888B-4886B3D73E5F.jpeg",
+    "/media/bts/IMG_1964.jpeg",
+    "/media/bts/IMG_1966.jpeg",
+    "/media/bts/IMG_1971.jpeg"
+  ],
+  "roles": [
+    "Creative Director",
+    "Acting",
+    "Edit Concept",
+    "Script",
+    "Direction",
+    "Editing"
+  ]
+}
