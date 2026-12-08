@@ -6,10 +6,6 @@
   "heroImage": "/media/f94b0d9e-55ef-4b09-9501-ce773ecbd943_original.png",
   "portraits": [
     {
-      "src": "/media/portrait-dark.png",
-      "label": "Studio portrait"
-    },
-    {
       "src": "/media/profile-sports.jpg",
       "label": "Spain shirt portrait"
     }
