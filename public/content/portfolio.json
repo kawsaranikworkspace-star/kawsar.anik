@@ -8,6 +8,10 @@
     {
       "src": "/media/profile-sports.jpg",
       "label": "Spain shirt portrait"
+    },
+    {
+      "src": "/media/kawsar-smiling.jpg",
+      "label": "Smile"
     }
   ],
   "social": {
